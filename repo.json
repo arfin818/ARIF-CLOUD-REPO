@@ -1,0 +1,9 @@
+
+{
+  "name": "ARIF CLOUD REPO",
+  "description": "Personal CloudStream Extension Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/arfin818/ARIF-CLOUD-REPO/builds/plugins.json"
+  ]
+}
